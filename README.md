@@ -216,4 +216,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/2097-valid-arrangement-of-pairs) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0206-reverse-linked-list) |
+## Recursion
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
