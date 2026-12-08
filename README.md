@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0146-lru-cache) |
 | [1096-brace-expansion-ii](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1202-smallest-string-with-swaps) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -223,9 +224,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0206-reverse-linked-list) |
 ## Recursion
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0206-reverse-linked-list) |
+## Design
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0146-lru-cache) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
