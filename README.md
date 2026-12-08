@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0042-trapping-rain-water) |
 | [0506-relative-ranks](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0506-relative-ranks) |
 | [1202-smallest-string-with-swaps](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1202-smallest-string-with-swaps) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0042-trapping-rain-water) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3524-find-x-value-of-array-i](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/3524-find-x-value-of-array-i) |
@@ -118,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0042-trapping-rain-water) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1021-remove-outermost-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1096-brace-expansion-ii) |
@@ -208,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0042-trapping-rain-water) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/3884-first-matching-character-from-both-ends) |
 ## Eulerian Circuit
 |  |
@@ -238,4 +242,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0146-lru-cache) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
