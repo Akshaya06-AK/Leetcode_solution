@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2301-match-substring-after-replacement](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/2301-match-substring-after-replacement) |
 | [3498-reverse-degree-of-a-string](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/3884-first-matching-character-from-both-ends) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2097-valid-arrangement-of-pairs](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2301-match-substring-after-replacement](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3524-find-x-value-of-array-i](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/3525-find-x-value-of-array-ii) |
@@ -114,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1202-smallest-string-with-swaps) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/2301-match-substring-after-replacement) |
 ## Binary Search
 |  |
 | ------- |
@@ -294,4 +297,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0347-top-k-frequent-elements) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
