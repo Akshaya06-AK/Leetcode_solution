@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0036-valid-sudoku) |
 | [0042-trapping-rain-water](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0042-trapping-rain-water) |
 | [0066-plus-one](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0088-merge-sorted-array) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0036-valid-sudoku](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0036-valid-sudoku) |
 | [0146-lru-cache](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0146-lru-cache) |
 | [0347-top-k-frequent-elements](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0349-intersection-of-two-arrays) |
@@ -175,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0036-valid-sudoku) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 ## Greedy
 |  |
