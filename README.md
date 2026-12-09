@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0009-palindrome-number) |
+| [0066-plus-one](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0066-plus-one) |
 | [0258-add-digits](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0258-add-digits) |
 | [1201-ugly-number-iii](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1201-ugly-number-iii) |
 | [2235-add-two-integers](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/2235-add-two-integers) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0042-trapping-rain-water) |
+| [0066-plus-one](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0088-merge-sorted-array) |
 | [0506-relative-ranks](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0506-relative-ranks) |
 | [1202-smallest-string-with-swaps](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1202-smallest-string-with-swaps) |
