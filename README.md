@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0042-trapping-rain-water) |
+| [0088-merge-sorted-array](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0088-merge-sorted-array) |
 | [0506-relative-ranks](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0506-relative-ranks) |
 | [1202-smallest-string-with-swaps](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1202-smallest-string-with-swaps) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0088-merge-sorted-array) |
 | [0506-relative-ranks](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0506-relative-ranks) |
 | [1096-brace-expansion-ii](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1202-smallest-string-with-swaps) |
@@ -215,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0042-trapping-rain-water) |
+| [0088-merge-sorted-array](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0088-merge-sorted-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/3884-first-matching-character-from-both-ends) |
 ## Eulerian Circuit
 |  |
