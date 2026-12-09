@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0042-trapping-rain-water) |
 | [0066-plus-one](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0088-merge-sorted-array) |
+| [0347-top-k-frequent-elements](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0349-intersection-of-two-arrays) |
 | [0506-relative-ranks](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0506-relative-ranks) |
 | [0724-find-pivot-index](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0724-find-pivot-index) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0146-lru-cache](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0146-lru-cache) |
+| [0347-top-k-frequent-elements](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0349-intersection-of-two-arrays) |
 | [0383-ransom-note](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0383-ransom-note) |
 | [1096-brace-expansion-ii](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1096-brace-expansion-ii) |
@@ -151,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0088-merge-sorted-array) |
+| [0347-top-k-frequent-elements](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0349-intersection-of-two-arrays) |
 | [0506-relative-ranks](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0506-relative-ranks) |
 | [1096-brace-expansion-ii](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1096-brace-expansion-ii) |
@@ -183,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0347-top-k-frequent-elements) |
 | [0506-relative-ranks](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0506-relative-ranks) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Combinatorics
@@ -273,5 +277,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0383-ransom-note) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
