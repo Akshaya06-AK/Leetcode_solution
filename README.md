@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0088-merge-sorted-array) |
 | [0506-relative-ranks](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0506-relative-ranks) |
+| [0724-find-pivot-index](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0724-find-pivot-index) |
 | [1202-smallest-string-with-swaps](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1202-smallest-string-with-swaps) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0724-find-pivot-index](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0724-find-pivot-index) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2256-minimum-average-difference](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/2256-minimum-average-difference) |
 ## Backtracking
