@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0032-longest-valid-parentheses) |
+| [0383-ransom-note](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0383-ransom-note) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1021-remove-outermost-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1096-brace-expansion-ii) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0146-lru-cache](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0146-lru-cache) |
 | [0349-intersection-of-two-arrays](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0349-intersection-of-two-arrays) |
+| [0383-ransom-note](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0383-ransom-note) |
 | [1096-brace-expansion-ii](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1202-smallest-string-with-swaps) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -268,4 +270,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0042-trapping-rain-water) |
+## Counting
+|  |
+| ------- |
+| [0383-ransom-note](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0383-ransom-note) |
 <!---LeetCode Topics End-->
