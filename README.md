@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0009-palindrome-number) |
+| [0062-unique-paths](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0066-plus-one) |
 | [0258-add-digits](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0258-add-digits) |
 | [1201-ugly-number-iii](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1201-ugly-number-iii) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0042-trapping-rain-water) |
+| [0062-unique-paths](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0062-unique-paths) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3524-find-x-value-of-array-i](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/3524-find-x-value-of-array-i) |
@@ -201,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Combinatorics
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0062-unique-paths) |
 | [1201-ugly-number-iii](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1201-ugly-number-iii) |
 ## Number Theory
 |  |
