@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/0258-add-digits) |
+| [1920-build-array-from-permutation](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1920-build-array-from-permutation) |
 | [2295-replace-elements-in-an-array](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/2295-replace-elements-in-an-array) |
 | [3498-reverse-degree-of-a-string](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1920-build-array-from-permutation](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/1920-build-array-from-permutation) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Akshaya06-AK/Leetcode_solution/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
